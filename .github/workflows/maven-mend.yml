@@ -16,13 +16,13 @@ permissions:
 
 jobs:
   build:
-    uses: project-ncl/shared-github-actions/.github/workflows/maven-ci.yml@8c2c4f3c61bdc5a9f31eb496763e8f92bb9cfcb3 # NCLSUP1832 test, replace with release tag
+    uses: project-ncl/shared-github-actions/.github/workflows/maven-ci.yml@6ec64de62fe70e62edaab40d7e3d170f221aa2b2 # NCLSUP1832 test, replace with release tag
     with:
       upload_artifacts: true
 
   call-mend-ci:
     needs: build
-    uses: project-ncl/shared-github-actions/.github/workflows/mend-ci.yml@8c2c4f3c61bdc5a9f31eb496763e8f92bb9cfcb3 # NCLSUP1832 test, replace with release tag
+    uses: project-ncl/shared-github-actions/.github/workflows/mend-ci.yml@6ec64de62fe70e62edaab40d7e3d170f221aa2b2 # NCLSUP1832 test, replace with release tag
     with:
       project_name: 'project-ncl/bifrost'
       SCA: true
