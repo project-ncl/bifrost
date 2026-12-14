@@ -66,12 +66,11 @@
     <excludeTags>debug-test</excludeTags>
     <tagSuffix/>
     <!--
-       - we specify both version and digest so that dependabot updates
+       - we specify both version and digest so that gh-action updates
        - both. The version is great for humans, the digest great for
        - pinning the version properly
       -->
-    <jib.base.image.version>1.24-7</jib.base.image.version>
-    <jib.base.image.digest>sha256:5ee73448f86838eecff13f80512b49ff6ea0fa21aaf5d1fa8afe3402fc965e9e</jib.base.image.digest>
+    <quarkus.jib.base-jvm-image>registry.access.redhat.com/ubi10/openjdk-21-runtime:1.24-7@sha256:5ee73448f86838eecff13f80512b49ff6ea0fa21aaf5d1fa8afe3402fc965e9e</quarkus.jib.base-jvm-image>
   </properties>
 
   <dependencyManagement>
@@ -245,9 +244,6 @@
           <finalName>bifrost</finalName>
           <!-- needed to publish to maven central -->
           <skipOriginalJarRename>true</skipOriginalJarRename>
-          <systemProperties>
-            <quarkus.jib.base-jvm-image>registry.access.redhat.com/ubi10/openjdk-21-runtime:${jib.base.image.version}@${jib.base.image.digest}</quarkus.jib.base-jvm-image>
-          </systemProperties>
         </configuration>
         <executions>
           <execution>
