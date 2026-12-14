@@ -70,7 +70,7 @@
        - both. The version is great for humans, the digest great for
        - pinning the version properly
       -->
-    <quarkus.jib.base-jvm-image>registry.access.redhat.com/ubi10/openjdk-21-runtime:1.24-7@sha256:5ee73448f86838eecff13f80512b49ff6ea0fa21aaf5d1fa8afe3402fc965e9e</quarkus.jib.base-jvm-image>
+    <quarkus.jib.base-jvm-image>registry.access.redhat.com/ubi10/openjdk-21-runtime:1.24-25@sha256:7d7455f5bacadfc67abb3df4ab0968654faf22b77b365d01d4ec22af4974e3fd</quarkus.jib.base-jvm-image>
   </properties>
 
   <dependencyManagement>
