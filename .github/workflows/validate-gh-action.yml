@@ -9,4 +9,4 @@ on:
 jobs:
 
   validate:
-    uses: project-ncl/shared-github-actions/.github/workflows/validate-gh-action.yml@af62bc3c8181df77581ddf64859f9bba9129fcad # v0.0.28
+    uses: project-ncl/shared-github-actions/.github/workflows/validate-gh-action.yml@8c2c4f3c61bdc5a9f31eb496763e8f92bb9cfcb3 # NCLSUP1832 test, replace with release tag
