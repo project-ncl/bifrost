@@ -23,6 +23,6 @@ public class UserRoles {
     public static final String USERS_ADMIN = "pnc-users-admin";
     public static final String BIFROST_FINAL_LOG_CREATE = "pnc-app-bifrost-final-log-create";
     public static final String BIFROST_FINAL_LOG_DELETE = "pnc-app-bifrost-final-log-delete";
-    /** Role used by read-only service accounts to read logs: final logs and the /text, /lines and metadata endpoints */
+    /** Role used by read-only service accounts to read final logs only (no access to live logs) */
     public static final String BIFROST_FINAL_LOG_READ = "pnc-app-bifrost-final-logs-read";
 }

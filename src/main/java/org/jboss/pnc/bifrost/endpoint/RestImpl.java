@@ -72,7 +72,7 @@ import io.opentelemetry.instrumentation.annotations.WithSpan;
  * @author <a href="mailto:matejonnet@gmail.com">Matej Lazar</a>
  */
 @Path("/")
-@RolesAllowed({ UserRoles.BIFROST_FINAL_LOG_READ, UserRoles.USERS, UserRoles.USERS_ADMIN })
+@RolesAllowed({ UserRoles.USERS, UserRoles.USERS_ADMIN })
 public class RestImpl implements Bifrost {
     @ConfigProperty(name = "quarkus.application.name")
     String name;
