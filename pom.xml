@@ -28,7 +28,7 @@
 
   <groupId>org.jboss.pnc.bifrost</groupId>
   <artifactId>bifrost-server</artifactId>
-  <version>4.0.1</version>
+  <version>4.0.2-SNAPSHOT</version>
 
   <name>bifrost</name>
   <description>Log subscriptions service</description>
@@ -53,7 +53,7 @@
   <scm>
     <connection>scm:git:http://github.com/project-ncl/bifrost.git</connection>
     <developerConnection>scm:git:git@github.com:project-ncl/bifrost.git</developerConnection>
-    <tag>4.0.1</tag>
+    <tag>HEAD</tag>
     <url>http://github.com/project-ncl/bifrost</url>
   </scm>
   <properties>
