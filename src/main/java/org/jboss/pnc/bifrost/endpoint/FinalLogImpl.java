@@ -65,7 +65,7 @@ import io.quarkus.logging.Log;
 import io.quarkus.runtime.configuration.MemorySize;
 import lombok.extern.slf4j.Slf4j;
 
-@RolesAllowed({ UserRoles.USERS, UserRoles.USERS_ADMIN })
+@RolesAllowed({ UserRoles.BIFROST_FINAL_LOG_READ, UserRoles.USERS, UserRoles.USERS_ADMIN })
 @Slf4j
 public class FinalLogImpl implements FinalLogRest {
     @ConfigProperty(name = "quarkus.http.limits.max-body-size")
